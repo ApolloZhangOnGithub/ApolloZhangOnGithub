@@ -1,4 +1,4 @@
-## Solving Human-Level AGI By 2030.
+## Solving AGI at And above all Human Perspective By 2030.
 
 <!--
 **ApolloZhangOnGithub/ApolloZhangOnGithub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
